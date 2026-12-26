@@ -1,0 +1,929 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		05EA4BB2E6258AA08E242A77 /* YTMusicShieldmacOSApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = B7C2D204B47DEA2A7EAF711F /* YTMusicShieldmacOSApp.swift */; };
+		066F9B906ADE782B222A3652 /* FilterListUpdater.swift in Sources */ = {isa = PBXBuildFile; fileRef = C8C4A2EBD8CF0E00C398EFBC /* FilterListUpdater.swift */; };
+		06D0847DC702993C84422682 /* DownloadsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1877C707E78DB47B9C32DD14 /* DownloadsView.swift */; };
+		0A2CD7EC50BD194411A5B121 /* DownloadsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1877C707E78DB47B9C32DD14 /* DownloadsView.swift */; };
+		11EEBA532E8DC38DF1A7C5D2 /* ScriptletProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4BC85C44768415FA2C1C58A6 /* ScriptletProvider.swift */; };
+		1B36F67B2F2A1CD6D6D7CDDC /* MusicLibraryStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2FD736A201E48372D9363D58 /* MusicLibraryStore.swift */; };
+		1CF9E7511F8F37DD4F70DBB4 /* UserAgentProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6EC2211F652693E76CEB3A00 /* UserAgentProvider.swift */; };
+		1D5A20893CC07F746D4072E5 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 98378C665BE31B86B4FC0F6B /* Assets.xcassets */; };
+		1E2535E51F369D80AE6E8F98 /* WatchSyncModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8BCE889C471DBA94C863EEA3 /* WatchSyncModels.swift */; };
+		248A82CE9121E51191F8F973 /* WatchSyncModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8BCE889C471DBA94C863EEA3 /* WatchSyncModels.swift */; };
+		2A3306B7D9F6BFC6D18C1AE7 /* ScriptletProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4BC85C44768415FA2C1C58A6 /* ScriptletProvider.swift */; };
+		2BF2E685202639A1A09182B6 /* AdblockRust.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = 30532E98EB6E933A6E5EAC10 /* AdblockRust.xcframework */; };
+		2EBAC98F8576916B4879D2FF /* MediaSessionBridge.swift in Sources */ = {isa = PBXBuildFile; fileRef = EB284D7E45BA2FA54988D758 /* MediaSessionBridge.swift */; };
+		33A65F94DA173E4969476130 /* WatchSyncModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8BCE889C471DBA94C863EEA3 /* WatchSyncModels.swift */; };
+		384D2949AAC9B2A41CAAC0EB /* WatchPlaybackStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0BFE0860797685DE748D4559 /* WatchPlaybackStore.swift */; };
+		3CFA99628E60A5200AEA76A1 /* MusicLibraryModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0583C07FF745D0B89C7BA807 /* MusicLibraryModels.swift */; };
+		3EB6EA2A4441EA6899D2778A /* SongActionGlassOverlay.swift in Sources */ = {isa = PBXBuildFile; fileRef = 25C80D69FDA7CEBE7CE99D22 /* SongActionGlassOverlay.swift */; };
+		415A0E77280DF7558BB51E8C /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 98378C665BE31B86B4FC0F6B /* Assets.xcassets */; };
+		422B71575FD0DA78F3EAA876 /* YouTubeWebView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FC3E38238C3C5808858F296D /* YouTubeWebView.swift */; };
+		44FBA013848668A89C059332 /* YouTubeWebView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FC3E38238C3C5808858F296D /* YouTubeWebView.swift */; };
+		46B1646A88B519F64CF805EF /* AudioDownloadService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4BB0D8C6F03698FA4BCB7D71 /* AudioDownloadService.swift */; };
+		48EB11F9E8B8AEE71854AF33 /* AdblockRust.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = 30532E98EB6E933A6E5EAC10 /* AdblockRust.xcframework */; };
+		4AF2D7DBB00924C180F7D861 /* FloatingMiniPlayer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6B7801525F018363B1C6FD5B /* FloatingMiniPlayer.swift */; };
+		4EA89EE5A3C8573DAC8FC6E7 /* LibraryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 73996C808B2293186E85D7EE /* LibraryView.swift */; };
+		589630B20D15E23ACE4FB008 /* LibraryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 73996C808B2293186E85D7EE /* LibraryView.swift */; };
+		59EC4BDE61727B8312BF0111 /* WatchSyncModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8BCE889C471DBA94C863EEA3 /* WatchSyncModels.swift */; };
+		5BD1AA903A20EA14ADF3CF65 /* NowPlayingOverlayView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCCF46E3369F4BEBF2AA0AB1 /* NowPlayingOverlayView.swift */; };
+		5C562F8342A336FE86229F5C /* ScriptletProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4BC85C44768415FA2C1C58A6 /* ScriptletProvider.swift */; };
+		5D8C5F8634D1BFDC09A8B7D6 /* SongActionGlassOverlay.swift in Sources */ = {isa = PBXBuildFile; fileRef = 25C80D69FDA7CEBE7CE99D22 /* SongActionGlassOverlay.swift */; };
+		5F25B9A7677C832D04E4DA54 /* MusicLibraryStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2FD736A201E48372D9363D58 /* MusicLibraryStore.swift */; };
+		6910FAC5674E283AB6C35D7F /* AdblockRust.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = 30532E98EB6E933A6E5EAC10 /* AdblockRust.xcframework */; };
+		6B0AF71755B667A626DA4EE1 /* MusicLibraryStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2FD736A201E48372D9363D58 /* MusicLibraryStore.swift */; };
+		6F049CA415E070175278154B /* MediaSessionBridge.swift in Sources */ = {isa = PBXBuildFile; fileRef = EB284D7E45BA2FA54988D758 /* MediaSessionBridge.swift */; };
+		7054C2B18370A9A29A98C50C /* YTMusicShieldiPadOSApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6429FA896B176BEEB7788507 /* YTMusicShieldiPadOSApp.swift */; };
+		72B450C82EE09FDFCD44AE76 /* DownloadsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1877C707E78DB47B9C32DD14 /* DownloadsView.swift */; };
+		742A624A00FCBAE92563E9AA /* YTMusicShieldwatchOSApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = F834C09931ADE1E998E4E25E /* YTMusicShieldwatchOSApp.swift */; };
+		7DF11050A37541C53FAFA858 /* SongActionGlassOverlay.swift in Sources */ = {isa = PBXBuildFile; fileRef = 25C80D69FDA7CEBE7CE99D22 /* SongActionGlassOverlay.swift */; };
+		80032C9FB586F951742D9116 /* YTMusicShieldiOSApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 119AE93744CB1E4FBA7662EB /* YTMusicShieldiOSApp.swift */; };
+		845BFCB4F5ACFB4E6C0D5B9E /* AdblockRuleStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = A9B1328FE6BDCC7419C6B698 /* AdblockRuleStore.swift */; };
+		849216C492AEBC31999ACE20 /* UserAgentProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6EC2211F652693E76CEB3A00 /* UserAgentProvider.swift */; };
+		84B2682C39C577C157E1774E /* UserAgentProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6EC2211F652693E76CEB3A00 /* UserAgentProvider.swift */; };
+		85178DA6DDC9D4C803A5925F /* LibraryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 73996C808B2293186E85D7EE /* LibraryView.swift */; };
+		882B3B434C7762BA20956F68 /* YTMusicBottomBar.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2C2C0E5CCC358681A2CF5AFB /* YTMusicBottomBar.swift */; };
+		8DB06751B6D00F2D01FFFB6D /* NowPlayingOverlayView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCCF46E3369F4BEBF2AA0AB1 /* NowPlayingOverlayView.swift */; };
+		9EC7FEA364B34103F9A158AD /* YTMusicBottomBar.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2C2C0E5CCC358681A2CF5AFB /* YTMusicBottomBar.swift */; };
+		A15C1F682442663608116B7B /* ServerSettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A61ACD1B6DB0BA7ABBD0A5DB /* ServerSettingsView.swift */; };
+		A24EA6C72DB49E49CC5A55F7 /* DefaultFilterLists.swift in Sources */ = {isa = PBXBuildFile; fileRef = EB17DB636FA3F8FEAE19058E /* DefaultFilterLists.swift */; };
+		A2FB0E74639B4B2754080B28 /* NowPlayingOverlayView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCCF46E3369F4BEBF2AA0AB1 /* NowPlayingOverlayView.swift */; };
+		AA2826AD56E0E41E820C14FC /* FloatingMiniPlayer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6B7801525F018363B1C6FD5B /* FloatingMiniPlayer.swift */; };
+		AA978CE689E70F29F275C28D /* AdblockRuleStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = A9B1328FE6BDCC7419C6B698 /* AdblockRuleStore.swift */; };
+		ADAC22603B7099AE103CEEF2 /* ServerSettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A61ACD1B6DB0BA7ABBD0A5DB /* ServerSettingsView.swift */; };
+		B37530799F40719B50847ADD /* MusicLibraryModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0583C07FF745D0B89C7BA807 /* MusicLibraryModels.swift */; };
+		B38041CF515481457ADFCF7B /* YTMusicBottomBar.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2C2C0E5CCC358681A2CF5AFB /* YTMusicBottomBar.swift */; };
+		B5A47E107ED54B6EA52B1844 /* FloatingMiniPlayer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6B7801525F018363B1C6FD5B /* FloatingMiniPlayer.swift */; };
+		BA8C705525A45A414C7513BB /* YTMusicShield-watchOS.app in Embed Watch Content */ = {isa = PBXBuildFile; fileRef = 5C6C8540D3A81772BA638F9A /* YTMusicShield-watchOS.app */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		BB8CBC1E104A6A605BD7BDFC /* AdblockRuleStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = A9B1328FE6BDCC7419C6B698 /* AdblockRuleStore.swift */; };
+		BE316BCC2C5C7CE1A7CEE910 /* FilterListUpdater.swift in Sources */ = {isa = PBXBuildFile; fileRef = C8C4A2EBD8CF0E00C398EFBC /* FilterListUpdater.swift */; };
+		C3AC1C73FA5746F67F50DE1C /* FilterListUpdater.swift in Sources */ = {isa = PBXBuildFile; fileRef = C8C4A2EBD8CF0E00C398EFBC /* FilterListUpdater.swift */; };
+		CF82602C41CBF95943E43EFA /* YouTubeWebView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FC3E38238C3C5808858F296D /* YouTubeWebView.swift */; };
+		D57070CD3FA42B5541B43575 /* AudioDownloadService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4BB0D8C6F03698FA4BCB7D71 /* AudioDownloadService.swift */; };
+		D758DA446244F94EB735B82F /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 98378C665BE31B86B4FC0F6B /* Assets.xcassets */; };
+		DE91BFB57118A3F19F3A5827 /* DefaultFilterLists.swift in Sources */ = {isa = PBXBuildFile; fileRef = EB17DB636FA3F8FEAE19058E /* DefaultFilterLists.swift */; };
+		EB8D957F2BC3066F83C47EDF /* AudioDownloadService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4BB0D8C6F03698FA4BCB7D71 /* AudioDownloadService.swift */; };
+		F0197E755DFB1E5AD9722CDB /* MusicLibraryModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0583C07FF745D0B89C7BA807 /* MusicLibraryModels.swift */; };
+		F088FB27235E3A598B3BC1E9 /* MediaSessionBridge.swift in Sources */ = {isa = PBXBuildFile; fileRef = EB284D7E45BA2FA54988D758 /* MediaSessionBridge.swift */; };
+		F0F48D616995EB7838C04AF5 /* AudioDownloadService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4BB0D8C6F03698FA4BCB7D71 /* AudioDownloadService.swift */; };
+		F3CE51ECCF5E7970428273D2 /* ServerSettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A61ACD1B6DB0BA7ABBD0A5DB /* ServerSettingsView.swift */; };
+		F5CBED16AF4A75972EFBAD71 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 98378C665BE31B86B4FC0F6B /* Assets.xcassets */; };
+		F6CF043DFF0C67CDE2887353 /* WatchSessionBridge.swift in Sources */ = {isa = PBXBuildFile; fileRef = E3F1C87352E1C025A2A46435 /* WatchSessionBridge.swift */; };
+		FF79585B0DE19CDF2E4E395B /* DefaultFilterLists.swift in Sources */ = {isa = PBXBuildFile; fileRef = EB17DB636FA3F8FEAE19058E /* DefaultFilterLists.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		13A79E81A78E3CF5FB783FB5 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 05A41303EAEE64538895B548 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = CDCF5DB4F4D8C103E8DE9DF1;
+			remoteInfo = "YTMusicShield-watchOS";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		525079A49B3E9D651BBD9494 /* Embed Watch Content */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "$(CONTENTS_FOLDER_PATH)/Watch";
+			dstSubfolderSpec = 16;
+			files = (
+				BA8C705525A45A414C7513BB /* YTMusicShield-watchOS.app in Embed Watch Content */,
+			);
+			name = "Embed Watch Content";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		0583C07FF745D0B89C7BA807 /* MusicLibraryModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MusicLibraryModels.swift; sourceTree = "<group>"; };
+		0BFE0860797685DE748D4559 /* WatchPlaybackStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WatchPlaybackStore.swift; sourceTree = "<group>"; };
+		119AE93744CB1E4FBA7662EB /* YTMusicShieldiOSApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = YTMusicShieldiOSApp.swift; sourceTree = "<group>"; };
+		1877C707E78DB47B9C32DD14 /* DownloadsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DownloadsView.swift; sourceTree = "<group>"; };
+		25C80D69FDA7CEBE7CE99D22 /* SongActionGlassOverlay.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SongActionGlassOverlay.swift; sourceTree = "<group>"; };
+		2C2C0E5CCC358681A2CF5AFB /* YTMusicBottomBar.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = YTMusicBottomBar.swift; sourceTree = "<group>"; };
+		2FD736A201E48372D9363D58 /* MusicLibraryStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MusicLibraryStore.swift; sourceTree = "<group>"; };
+		30532E98EB6E933A6E5EAC10 /* AdblockRust.xcframework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcframework; name = AdblockRust.xcframework; path = Frameworks/AdblockRust.xcframework; sourceTree = "<group>"; };
+		4BB0D8C6F03698FA4BCB7D71 /* AudioDownloadService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudioDownloadService.swift; sourceTree = "<group>"; };
+		4BC85C44768415FA2C1C58A6 /* ScriptletProvider.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScriptletProvider.swift; sourceTree = "<group>"; };
+		5C6C8540D3A81772BA638F9A /* YTMusicShield-watchOS.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "YTMusicShield-watchOS.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		6429FA896B176BEEB7788507 /* YTMusicShieldiPadOSApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = YTMusicShieldiPadOSApp.swift; sourceTree = "<group>"; };
+		6B7801525F018363B1C6FD5B /* FloatingMiniPlayer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FloatingMiniPlayer.swift; sourceTree = "<group>"; };
+		6EC2211F652693E76CEB3A00 /* UserAgentProvider.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserAgentProvider.swift; sourceTree = "<group>"; };
+		73996C808B2293186E85D7EE /* LibraryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LibraryView.swift; sourceTree = "<group>"; };
+		7D0F8DFE423885ADC74EBE5D /* YTMusicShield-iPadOS.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = "YTMusicShield-iPadOS.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		85A3C36603592B25DC244C86 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		8BCE889C471DBA94C863EEA3 /* WatchSyncModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WatchSyncModels.swift; sourceTree = "<group>"; };
+		8EE61BEE84A4A0745D4AB387 /* YTMusicShield-macOS.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "YTMusicShield-macOS.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		98378C665BE31B86B4FC0F6B /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		A61ACD1B6DB0BA7ABBD0A5DB /* ServerSettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ServerSettingsView.swift; sourceTree = "<group>"; };
+		A9B1328FE6BDCC7419C6B698 /* AdblockRuleStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AdblockRuleStore.swift; sourceTree = "<group>"; };
+		B7C2D204B47DEA2A7EAF711F /* YTMusicShieldmacOSApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = YTMusicShieldmacOSApp.swift; sourceTree = "<group>"; };
+		BCCF46E3369F4BEBF2AA0AB1 /* NowPlayingOverlayView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NowPlayingOverlayView.swift; sourceTree = "<group>"; };
+		C8C4A2EBD8CF0E00C398EFBC /* FilterListUpdater.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FilterListUpdater.swift; sourceTree = "<group>"; };
+		E3F1C87352E1C025A2A46435 /* WatchSessionBridge.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WatchSessionBridge.swift; sourceTree = "<group>"; };
+		EB17DB636FA3F8FEAE19058E /* DefaultFilterLists.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DefaultFilterLists.swift; sourceTree = "<group>"; };
+		EB284D7E45BA2FA54988D758 /* MediaSessionBridge.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MediaSessionBridge.swift; sourceTree = "<group>"; };
+		F152442AAFB5AF2716973DA0 /* YTMusicShield-iOS.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = "YTMusicShield-iOS.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		F834C09931ADE1E998E4E25E /* YTMusicShieldwatchOSApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = YTMusicShieldwatchOSApp.swift; sourceTree = "<group>"; };
+		FC3E38238C3C5808858F296D /* YouTubeWebView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = YouTubeWebView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		3BD24631504C1C59CB8147B4 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				2BF2E685202639A1A09182B6 /* AdblockRust.xcframework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		5B369214BE6856B132D090CD /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				48EB11F9E8B8AEE71854AF33 /* AdblockRust.xcframework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B68CB8DB06DF27A274E20FA7 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				6910FAC5674E283AB6C35D7F /* AdblockRust.xcframework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		09BAFCCC6259491E8BFD7B06 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				F152442AAFB5AF2716973DA0 /* YTMusicShield-iOS.app */,
+				7D0F8DFE423885ADC74EBE5D /* YTMusicShield-iPadOS.app */,
+				8EE61BEE84A4A0745D4AB387 /* YTMusicShield-macOS.app */,
+				5C6C8540D3A81772BA638F9A /* YTMusicShield-watchOS.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		101B7417522BE95F3C60CC75 = {
+			isa = PBXGroup;
+			children = (
+				7BF9CF48517F75714B448902 /* Apps */,
+				B34F7BC97D4C5BDF9A4E8538 /* Shared */,
+				229E9F72811EF50980046E1F /* Frameworks */,
+				09BAFCCC6259491E8BFD7B06 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		229E9F72811EF50980046E1F /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				30532E98EB6E933A6E5EAC10 /* AdblockRust.xcframework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		2E67A326C720FDFC7D475ACE /* watchOS */ = {
+			isa = PBXGroup;
+			children = (
+				0BFE0860797685DE748D4559 /* WatchPlaybackStore.swift */,
+				F834C09931ADE1E998E4E25E /* YTMusicShieldwatchOSApp.swift */,
+			);
+			path = watchOS;
+			sourceTree = "<group>";
+		};
+		4FC3E108461B2CE5899C6620 /* iPadOS */ = {
+			isa = PBXGroup;
+			children = (
+				6429FA896B176BEEB7788507 /* YTMusicShieldiPadOSApp.swift */,
+			);
+			path = iPadOS;
+			sourceTree = "<group>";
+		};
+		597B2EAA4CF6DB4441266511 /* WebPlayer */ = {
+			isa = PBXGroup;
+			children = (
+				6B7801525F018363B1C6FD5B /* FloatingMiniPlayer.swift */,
+				EB284D7E45BA2FA54988D758 /* MediaSessionBridge.swift */,
+				BCCF46E3369F4BEBF2AA0AB1 /* NowPlayingOverlayView.swift */,
+				6EC2211F652693E76CEB3A00 /* UserAgentProvider.swift */,
+				FC3E38238C3C5808858F296D /* YouTubeWebView.swift */,
+				2C2C0E5CCC358681A2CF5AFB /* YTMusicBottomBar.swift */,
+			);
+			path = WebPlayer;
+			sourceTree = "<group>";
+		};
+		5EF5DD339558617277F2E6AA /* Downloads */ = {
+			isa = PBXGroup;
+			children = (
+				4BB0D8C6F03698FA4BCB7D71 /* AudioDownloadService.swift */,
+				A61ACD1B6DB0BA7ABBD0A5DB /* ServerSettingsView.swift */,
+			);
+			path = Downloads;
+			sourceTree = "<group>";
+		};
+		60820DE13F6620A955719089 /* macOS */ = {
+			isa = PBXGroup;
+			children = (
+				85A3C36603592B25DC244C86 /* Info.plist */,
+				B7C2D204B47DEA2A7EAF711F /* YTMusicShieldmacOSApp.swift */,
+			);
+			path = macOS;
+			sourceTree = "<group>";
+		};
+		7BF9CF48517F75714B448902 /* Apps */ = {
+			isa = PBXGroup;
+			children = (
+				FFB48CFD8A23FFFE4B6B5A73 /* iOS */,
+				4FC3E108461B2CE5899C6620 /* iPadOS */,
+				60820DE13F6620A955719089 /* macOS */,
+				2E67A326C720FDFC7D475ACE /* watchOS */,
+			);
+			path = Apps;
+			sourceTree = "<group>";
+		};
+		8C044D86CF8B6513749A1390 /* ShieldEngine */ = {
+			isa = PBXGroup;
+			children = (
+				A9B1328FE6BDCC7419C6B698 /* AdblockRuleStore.swift */,
+				EB17DB636FA3F8FEAE19058E /* DefaultFilterLists.swift */,
+				C8C4A2EBD8CF0E00C398EFBC /* FilterListUpdater.swift */,
+				4BC85C44768415FA2C1C58A6 /* ScriptletProvider.swift */,
+			);
+			path = ShieldEngine;
+			sourceTree = "<group>";
+		};
+		B34F7BC97D4C5BDF9A4E8538 /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				98378C665BE31B86B4FC0F6B /* Assets.xcassets */,
+				5EF5DD339558617277F2E6AA /* Downloads */,
+				E8E23E7632A386B675D7CC86 /* Library */,
+				8C044D86CF8B6513749A1390 /* ShieldEngine */,
+				F22B28AAFA32C53F79E071F2 /* WatchSync */,
+				597B2EAA4CF6DB4441266511 /* WebPlayer */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		E8E23E7632A386B675D7CC86 /* Library */ = {
+			isa = PBXGroup;
+			children = (
+				1877C707E78DB47B9C32DD14 /* DownloadsView.swift */,
+				73996C808B2293186E85D7EE /* LibraryView.swift */,
+				0583C07FF745D0B89C7BA807 /* MusicLibraryModels.swift */,
+				2FD736A201E48372D9363D58 /* MusicLibraryStore.swift */,
+				25C80D69FDA7CEBE7CE99D22 /* SongActionGlassOverlay.swift */,
+			);
+			path = Library;
+			sourceTree = "<group>";
+		};
+		F22B28AAFA32C53F79E071F2 /* WatchSync */ = {
+			isa = PBXGroup;
+			children = (
+				8BCE889C471DBA94C863EEA3 /* WatchSyncModels.swift */,
+			);
+			path = WatchSync;
+			sourceTree = "<group>";
+		};
+		FFB48CFD8A23FFFE4B6B5A73 /* iOS */ = {
+			isa = PBXGroup;
+			children = (
+				E3F1C87352E1C025A2A46435 /* WatchSessionBridge.swift */,
+				119AE93744CB1E4FBA7662EB /* YTMusicShieldiOSApp.swift */,
+			);
+			path = iOS;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		023634A12C370C0A51496C14 /* YTMusicShield-macOS */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 6A77496A7A5F3B173A2AE1AD /* Build configuration list for PBXNativeTarget "YTMusicShield-macOS" */;
+			buildPhases = (
+				36EA7CE4EFC5547C2D2A9D76 /* Sources */,
+				9418F5E72CD65CD98BEC9916 /* Resources */,
+				5B369214BE6856B132D090CD /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "YTMusicShield-macOS";
+			packageProductDependencies = (
+			);
+			productName = "YTMusicShield-macOS";
+			productReference = 8EE61BEE84A4A0745D4AB387 /* YTMusicShield-macOS.app */;
+			productType = "com.apple.product-type.application";
+		};
+		BEFF44203176AB436A293CFC /* YTMusicShield-iOS */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = E788088FE737D387911972C5 /* Build configuration list for PBXNativeTarget "YTMusicShield-iOS" */;
+			buildPhases = (
+				0A7119F3CD8A5A614BB2E323 /* Sources */,
+				D080804C9BA835E1307616AF /* Resources */,
+				3BD24631504C1C59CB8147B4 /* Frameworks */,
+				525079A49B3E9D651BBD9494 /* Embed Watch Content */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				F1DF79820A1EA3FF96FE9C33 /* PBXTargetDependency */,
+			);
+			name = "YTMusicShield-iOS";
+			packageProductDependencies = (
+			);
+			productName = "YTMusicShield-iOS";
+			productReference = F152442AAFB5AF2716973DA0 /* YTMusicShield-iOS.app */;
+			productType = "com.apple.product-type.application";
+		};
+		CDCF5DB4F4D8C103E8DE9DF1 /* YTMusicShield-watchOS */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C9F844BF5961585E124E6B55 /* Build configuration list for PBXNativeTarget "YTMusicShield-watchOS" */;
+			buildPhases = (
+				A94D6A180366AC12151A378C /* Sources */,
+				E02616DE77281F45AC5F352F /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "YTMusicShield-watchOS";
+			packageProductDependencies = (
+			);
+			productName = "YTMusicShield-watchOS";
+			productReference = 5C6C8540D3A81772BA638F9A /* YTMusicShield-watchOS.app */;
+			productType = "com.apple.product-type.application";
+		};
+		D0A6793CD5A9311156A1F28E /* YTMusicShield-iPadOS */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 4E4091D3BAA70C6DBA7B0F06 /* Build configuration list for PBXNativeTarget "YTMusicShield-iPadOS" */;
+			buildPhases = (
+				A1C2EFEA865BDB0B67BCA7EA /* Sources */,
+				CEE6532AC799FBFFC716E56D /* Resources */,
+				B68CB8DB06DF27A274E20FA7 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "YTMusicShield-iPadOS";
+			packageProductDependencies = (
+			);
+			productName = "YTMusicShield-iPadOS";
+			productReference = 7D0F8DFE423885ADC74EBE5D /* YTMusicShield-iPadOS.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		05A41303EAEE64538895B548 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					023634A12C370C0A51496C14 = {
+						ProvisioningStyle = Automatic;
+					};
+					BEFF44203176AB436A293CFC = {
+						ProvisioningStyle = Automatic;
+					};
+					CDCF5DB4F4D8C103E8DE9DF1 = {
+						ProvisioningStyle = Automatic;
+					};
+					D0A6793CD5A9311156A1F28E = {
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 6A090BB9640582A628E4DEDC /* Build configuration list for PBXProject "YTMusicShield" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 101B7417522BE95F3C60CC75;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 09BAFCCC6259491E8BFD7B06 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				BEFF44203176AB436A293CFC /* YTMusicShield-iOS */,
+				D0A6793CD5A9311156A1F28E /* YTMusicShield-iPadOS */,
+				023634A12C370C0A51496C14 /* YTMusicShield-macOS */,
+				CDCF5DB4F4D8C103E8DE9DF1 /* YTMusicShield-watchOS */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		9418F5E72CD65CD98BEC9916 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				415A0E77280DF7558BB51E8C /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CEE6532AC799FBFFC716E56D /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F5CBED16AF4A75972EFBAD71 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D080804C9BA835E1307616AF /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1D5A20893CC07F746D4072E5 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E02616DE77281F45AC5F352F /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D758DA446244F94EB735B82F /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		0A7119F3CD8A5A614BB2E323 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AA978CE689E70F29F275C28D /* AdblockRuleStore.swift in Sources */,
+				46B1646A88B519F64CF805EF /* AudioDownloadService.swift in Sources */,
+				A24EA6C72DB49E49CC5A55F7 /* DefaultFilterLists.swift in Sources */,
+				72B450C82EE09FDFCD44AE76 /* DownloadsView.swift in Sources */,
+				BE316BCC2C5C7CE1A7CEE910 /* FilterListUpdater.swift in Sources */,
+				AA2826AD56E0E41E820C14FC /* FloatingMiniPlayer.swift in Sources */,
+				4EA89EE5A3C8573DAC8FC6E7 /* LibraryView.swift in Sources */,
+				F088FB27235E3A598B3BC1E9 /* MediaSessionBridge.swift in Sources */,
+				B37530799F40719B50847ADD /* MusicLibraryModels.swift in Sources */,
+				1B36F67B2F2A1CD6D6D7CDDC /* MusicLibraryStore.swift in Sources */,
+				5BD1AA903A20EA14ADF3CF65 /* NowPlayingOverlayView.swift in Sources */,
+				2A3306B7D9F6BFC6D18C1AE7 /* ScriptletProvider.swift in Sources */,
+				F3CE51ECCF5E7970428273D2 /* ServerSettingsView.swift in Sources */,
+				7DF11050A37541C53FAFA858 /* SongActionGlassOverlay.swift in Sources */,
+				1CF9E7511F8F37DD4F70DBB4 /* UserAgentProvider.swift in Sources */,
+				F6CF043DFF0C67CDE2887353 /* WatchSessionBridge.swift in Sources */,
+				248A82CE9121E51191F8F973 /* WatchSyncModels.swift in Sources */,
+				882B3B434C7762BA20956F68 /* YTMusicBottomBar.swift in Sources */,
+				80032C9FB586F951742D9116 /* YTMusicShieldiOSApp.swift in Sources */,
+				44FBA013848668A89C059332 /* YouTubeWebView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		36EA7CE4EFC5547C2D2A9D76 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BB8CBC1E104A6A605BD7BDFC /* AdblockRuleStore.swift in Sources */,
+				D57070CD3FA42B5541B43575 /* AudioDownloadService.swift in Sources */,
+				DE91BFB57118A3F19F3A5827 /* DefaultFilterLists.swift in Sources */,
+				0A2CD7EC50BD194411A5B121 /* DownloadsView.swift in Sources */,
+				066F9B906ADE782B222A3652 /* FilterListUpdater.swift in Sources */,
+				B5A47E107ED54B6EA52B1844 /* FloatingMiniPlayer.swift in Sources */,
+				85178DA6DDC9D4C803A5925F /* LibraryView.swift in Sources */,
+				2EBAC98F8576916B4879D2FF /* MediaSessionBridge.swift in Sources */,
+				F0197E755DFB1E5AD9722CDB /* MusicLibraryModels.swift in Sources */,
+				6B0AF71755B667A626DA4EE1 /* MusicLibraryStore.swift in Sources */,
+				8DB06751B6D00F2D01FFFB6D /* NowPlayingOverlayView.swift in Sources */,
+				11EEBA532E8DC38DF1A7C5D2 /* ScriptletProvider.swift in Sources */,
+				ADAC22603B7099AE103CEEF2 /* ServerSettingsView.swift in Sources */,
+				3EB6EA2A4441EA6899D2778A /* SongActionGlassOverlay.swift in Sources */,
+				84B2682C39C577C157E1774E /* UserAgentProvider.swift in Sources */,
+				59EC4BDE61727B8312BF0111 /* WatchSyncModels.swift in Sources */,
+				B38041CF515481457ADFCF7B /* YTMusicBottomBar.swift in Sources */,
+				05EA4BB2E6258AA08E242A77 /* YTMusicShieldmacOSApp.swift in Sources */,
+				422B71575FD0DA78F3EAA876 /* YouTubeWebView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A1C2EFEA865BDB0B67BCA7EA /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				845BFCB4F5ACFB4E6C0D5B9E /* AdblockRuleStore.swift in Sources */,
+				F0F48D616995EB7838C04AF5 /* AudioDownloadService.swift in Sources */,
+				FF79585B0DE19CDF2E4E395B /* DefaultFilterLists.swift in Sources */,
+				06D0847DC702993C84422682 /* DownloadsView.swift in Sources */,
+				C3AC1C73FA5746F67F50DE1C /* FilterListUpdater.swift in Sources */,
+				4AF2D7DBB00924C180F7D861 /* FloatingMiniPlayer.swift in Sources */,
+				589630B20D15E23ACE4FB008 /* LibraryView.swift in Sources */,
+				6F049CA415E070175278154B /* MediaSessionBridge.swift in Sources */,
+				3CFA99628E60A5200AEA76A1 /* MusicLibraryModels.swift in Sources */,
+				5F25B9A7677C832D04E4DA54 /* MusicLibraryStore.swift in Sources */,
+				A2FB0E74639B4B2754080B28 /* NowPlayingOverlayView.swift in Sources */,
+				5C562F8342A336FE86229F5C /* ScriptletProvider.swift in Sources */,
+				A15C1F682442663608116B7B /* ServerSettingsView.swift in Sources */,
+				5D8C5F8634D1BFDC09A8B7D6 /* SongActionGlassOverlay.swift in Sources */,
+				849216C492AEBC31999ACE20 /* UserAgentProvider.swift in Sources */,
+				1E2535E51F369D80AE6E8F98 /* WatchSyncModels.swift in Sources */,
+				9EC7FEA364B34103F9A158AD /* YTMusicBottomBar.swift in Sources */,
+				7054C2B18370A9A29A98C50C /* YTMusicShieldiPadOSApp.swift in Sources */,
+				CF82602C41CBF95943E43EFA /* YouTubeWebView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A94D6A180366AC12151A378C /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				EB8D957F2BC3066F83C47EDF /* AudioDownloadService.swift in Sources */,
+				384D2949AAC9B2A41CAAC0EB /* WatchPlaybackStore.swift in Sources */,
+				33A65F94DA173E4969476130 /* WatchSyncModels.swift in Sources */,
+				742A624A00FCBAE92563E9AA /* YTMusicShieldwatchOSApp.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		F1DF79820A1EA3FF96FE9C33 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = CDCF5DB4F4D8C103E8DE9DF1 /* YTMusicShield-watchOS */;
+			targetProxy = 13A79E81A78E3CF5FB783FB5 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		1018097758100F09A5988C6F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Apps/watchOS/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "YT Music";
+				INFOPLIST_KEY_WKApplication = YES;
+				INFOPLIST_KEY_WKCompanionAppBundleIdentifier = com.psr.ytmusic;
+				PRODUCT_BUNDLE_IDENTIFIER = com.psr.ytmusic.watchkitapp;
+				PRODUCT_NAME = YTMusicShieldWatch;
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = 4;
+			};
+			name = Release;
+		};
+		208C47121BC1CF65A563FEFE /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				FRAMEWORK_SEARCH_PATHS = (
+					"$(inherited)",
+					"\"Frameworks\"",
+				);
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Apps/iOS/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "YT Music";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.psr.ytmusic;
+				PRODUCT_NAME = YTMusicShield;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		2319737C8ECAF550C2F29DEA /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				FRAMEWORK_SEARCH_PATHS = (
+					"$(inherited)",
+					"\"Frameworks\"",
+				);
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Apps/iPadOS/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "YT Music";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.psr.ytmusic.ipad;
+				PRODUCT_NAME = "YTMusicShield-iPad";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) TARGET_IPAD";
+				TARGETED_DEVICE_FAMILY = 2;
+			};
+			name = Debug;
+		};
+		35DE02B7017D23D09E1B4A85 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				FRAMEWORK_SEARCH_PATHS = (
+					"$(inherited)",
+					"\"Frameworks\"",
+				);
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Apps/iPadOS/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "YT Music";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.psr.ytmusic.ipad;
+				PRODUCT_NAME = "YTMusicShield-iPad";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) TARGET_IPAD";
+				TARGETED_DEVICE_FAMILY = 2;
+			};
+			name = Release;
+		};
+		458EE30755F91BE33E6623C5 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				DEAD_CODE_STRIPPING = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				"EXCLUDED_ARCHS[sdk=iphonesimulator*]" = x86_64;
+				"EXCLUDED_ARCHS[sdk=watchsimulator*]" = x86_64;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 6.0;
+				WATCHOS_DEPLOYMENT_TARGET = 10.0;
+			};
+			name = Release;
+		};
+		622BAF408C0ECCC89E04CC78 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = "Apps/macOS/YTMusicShield-macOS.entitlements";
+				COMBINE_HIDPI_IMAGES = YES;
+				FRAMEWORK_SEARCH_PATHS = (
+					"$(inherited)",
+					"\"Frameworks\"",
+				);
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Apps/macOS/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.psr.ytmusic.mac;
+				PRODUCT_NAME = "YT Music";
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+		6434583EA5B69CC66D7FC084 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = "Apps/macOS/YTMusicShield-macOS.entitlements";
+				COMBINE_HIDPI_IMAGES = YES;
+				FRAMEWORK_SEARCH_PATHS = (
+					"$(inherited)",
+					"\"Frameworks\"",
+				);
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Apps/macOS/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.psr.ytmusic.mac;
+				PRODUCT_NAME = "YT Music";
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+		9056D09E12074559D0DDC374 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				FRAMEWORK_SEARCH_PATHS = (
+					"$(inherited)",
+					"\"Frameworks\"",
+				);
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Apps/iOS/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "YT Music";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.psr.ytmusic;
+				PRODUCT_NAME = YTMusicShield;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		B3F7DD23BE2CC1C2CD8CEBCF /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Apps/watchOS/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "YT Music";
+				INFOPLIST_KEY_WKApplication = YES;
+				INFOPLIST_KEY_WKCompanionAppBundleIdentifier = com.psr.ytmusic;
+				PRODUCT_BUNDLE_IDENTIFIER = com.psr.ytmusic.watchkitapp;
+				PRODUCT_NAME = YTMusicShieldWatch;
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = 4;
+			};
+			name = Debug;
+		};
+		B65D64AF5084362C79DA1A29 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				DEAD_CODE_STRIPPING = YES;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				"EXCLUDED_ARCHS[sdk=iphonesimulator*]" = x86_64;
+				"EXCLUDED_ARCHS[sdk=watchsimulator*]" = x86_64;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 6.0;
+				WATCHOS_DEPLOYMENT_TARGET = 10.0;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		4E4091D3BAA70C6DBA7B0F06 /* Build configuration list for PBXNativeTarget "YTMusicShield-iPadOS" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				2319737C8ECAF550C2F29DEA /* Debug */,
+				35DE02B7017D23D09E1B4A85 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		6A090BB9640582A628E4DEDC /* Build configuration list for PBXProject "YTMusicShield" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B65D64AF5084362C79DA1A29 /* Debug */,
+				458EE30755F91BE33E6623C5 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		6A77496A7A5F3B173A2AE1AD /* Build configuration list for PBXNativeTarget "YTMusicShield-macOS" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				6434583EA5B69CC66D7FC084 /* Debug */,
+				622BAF408C0ECCC89E04CC78 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		C9F844BF5961585E124E6B55 /* Build configuration list for PBXNativeTarget "YTMusicShield-watchOS" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B3F7DD23BE2CC1C2CD8CEBCF /* Debug */,
+				1018097758100F09A5988C6F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		E788088FE737D387911972C5 /* Build configuration list for PBXNativeTarget "YTMusicShield-iOS" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				9056D09E12074559D0DDC374 /* Debug */,
+				208C47121BC1CF65A563FEFE /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 05A41303EAEE64538895B548 /* Project object */;
+}

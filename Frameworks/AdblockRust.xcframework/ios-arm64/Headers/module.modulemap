@@ -1,0 +1,4 @@
+module AdblockRust {
+    header "adblock_bridge.h"
+    export *
+}

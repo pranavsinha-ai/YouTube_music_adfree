@@ -1,0 +1,13 @@
+.DS_Store
+build_iphone/
+build_ipad/
+build_mac/
+build_watch/
+DerivedData/
+Rust/adblock-bridge/target/
+backend/yt-audio-actor/storage/
+backend/yt-audio-actor/__pycache__/
+*.xcuserstate
+xcuserdata/
+*.xcresult
+*.log
